@@ -108,6 +108,14 @@ nav a:hover{text-decoration:underline}
 
 /* como funciona */
 .band{background:var(--band);color:var(--band-fg)}
+.escada{display:flex;align-items:flex-end;gap:10px;margin-top:26px;border-bottom:4px solid var(--accent)}
+.escada .deg{flex:1 1 0;min-width:0;background:#1F3347;border-radius:6px 6px 0 0;padding:16px 14px;display:flex;flex-direction:column;gap:6px}
+.escada .deg:nth-child(1){min-height:200px;background:#1C2D3E}.escada .deg:nth-child(2){min-height:240px;background:#1F3347}.escada .deg:nth-child(3){min-height:280px;background:#223A51}.escada .deg:nth-child(4){min-height:320px;background:#26425C}.escada .deg:nth-child(5){min-height:360px;background:#2A4B68}
+.escada .n{width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-family:var(--f-display);font-weight:800;display:flex;align-items:center;justify-content:center}
+.escada h3{font-size:21px;color:var(--band-fg)}.escada .prod{font-weight:700;color:var(--accent);font-size:15px}.escada p{margin:0;font-size:15px;color:#C9D3DA}
+.escada-cta{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:22px}.escada-cta a.link{color:#C9D3DA}
+@media (max-width:760px){.escada{flex-direction:column;align-items:stretch;border-bottom:0}.escada .deg{flex:none;min-height:0!important;border-radius:6px}}
+
 .band .eyebrow{color:#9AA6AF}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:36px;border-top:2px solid var(--accent)}
 @media (max-width:800px){.steps{grid-template-columns:1fr}}
@@ -283,6 +291,25 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
           <div class="note"><b>Exemplo real.</b> No edital de Realeza/PR, o resumo apontou que o atestado de CBUQ só vale acompanhado de Certidão de Acervo Operacional (CAO), detalhe que inabilita muita empresa e que está na página 11.</div>
           <div class="note">O resumo não substitui a leitura do edital. Ele mostra onde olhar e ajuda a decidir rápido se vale a pena participar.</div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="escada">
+    <div class="wrap">
+      <div class="eyebrow">Do edital ao lance</div>
+      <h2 style="margin-top:10px">A escada em 5 passos. Suba no seu ritmo.</h2>
+      <div class="escada">
+        <div class="deg"><div class="n">1</div><h3>Encontrar</h3><div class="prod">Alerta diário</div><p>As licitações novas do seu perfil, todo dia útil.</p></div>
+        <div class="deg"><div class="n">2</div><h3>Avaliar</h3><div class="prod">Aptidão</div><p>Apto, apto com parceiro ou não apto.</p></div>
+        <div class="deg"><div class="n">3</div><h3>Orçar</h3><div class="prod">Kit de Orçamentos</div><p>Planilhas prontas para montar o preço.</p></div>
+        <div class="deg"><div class="n">4</div><h3>Participar</h3><div class="prod">Assessoria</div><p>Documentos, proposta, esclarecimentos e recursos.</p></div>
+        <div class="deg"><div class="n">5</div><h3>Disputar</h3><div class="prod">Robô de lances</div><p>Lances no pregão sem passar do seu mínimo. Piloto em breve.</p></div>
+      </div>
+      <div class="escada-cta">
+        <a class="btn primary" href="#piloto">Comece pelo passo 1: 30 dias grátis</a>
+        <a class="link" href="#planos">Ver planos e valores</a>
+        <a class="link" href="https://wa.me/5541988461488">ou fale no WhatsApp (41) 98846-1488</a>
       </div>
     </div>
   </section>
